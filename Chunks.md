@@ -1,12 +1,12 @@
-nHibernate log markers:
-        2015-04-15 11:52:57,426 [21] INFO  Common
-        2015-04-15 11:52:57,427 [21] DEBUG NHibernate.Loader.Criteria.CriteriaQueryTranslator
-        2015-04-15 11:52:57,429 [21] INFO  NHibernate.Loader.Loader
-        2015-04-15 11:52:57,429 [21] DEBUG NHibernate.SQL
-        2015-04-15 11:52:57,508 [21] DEBUG NHibernate.Loader.Loader
-        2015-04-15 11:52:57,508 [21] DEBUG NHibernate.Persister.Entity.AbstractEntityPersister
-        2015-04-15 11:52:57,773 [21] DEBUG NHibernate.Impl.SessionImpl
-        2015-04-15 11:52:58,038 [21] DEBUG NHibernate.Loader.Custom.Sql.SQLCustomQuery
+nHibernate sample log markers:
+* 2015-04-15 11:52:57,426 [21] INFO  Common
+* 2015-04-15 11:52:57,427 [21] DEBUG NHibernate.Loader.Criteria.CriteriaQueryTranslator
+* 2015-04-15 11:52:57,429 [21] INFO  NHibernate.Loader.Loader
+* 2015-04-15 11:52:57,429 [21] DEBUG NHibernate.SQL
+* 2015-04-15 11:52:57,508 [21] DEBUG NHibernate.Loader.Loader
+* 2015-04-15 11:52:57,508 [21] DEBUG NHibernate.Persister.Entity.AbstractEntityPersister
+* 2015-04-15 11:52:57,773 [21] DEBUG NHibernate.Impl.SessionImpl
+* 2015-04-15 11:52:58,038 [21] DEBUG NHibernate.Loader.Custom.Sql.SQLCustomQuery
 
 Supported log4net settings:
 
