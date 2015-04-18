@@ -1,1 +1,1 @@
-nHibernate log - text file with special grammar (see [Chunks])
+nHibernate log - text file with special grammar (see [Chunks](Chunks))
